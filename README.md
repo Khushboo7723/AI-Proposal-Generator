@@ -1,15 +1,5 @@
 #  AI Proposal Generator
 
-> **Generate professional, detailed client proposals in seconds — powered by Google Gemini AI**
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.55%2B-red?style=flat-square&logo=streamlit)
-![Gemini API](https://img.shields.io/badge/Google%20Gemini-API-orange?style=flat-square&logo=google)
-![ReportLab](https://img.shields.io/badge/ReportLab-PDF%20Export-green?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
-
----
-
 ##  Table of Contents
 
 - [What is This?](#-what-is-this)
