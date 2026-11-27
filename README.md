@@ -1,4 +1,4 @@
-# 📄 AI Proposal Generator
+#  AI Proposal Generator
 
 > **Generate professional, detailed client proposals in seconds — powered by Google Gemini AI**
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 - [What is This?](#-what-is-this)
 - [Features](#-features)
@@ -29,7 +29,7 @@
 
 ---
 
-## 🤔 What is This?
+##  What is This?
 
 The **AI Proposal Generator** is a beginner-friendly web application that helps freelancers, agencies, and consultants create professional client proposals automatically using Google's Gemini AI.
 
@@ -42,25 +42,25 @@ It's like having a professional proposal writer available 24/7 — for free.
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---------|-------------|
-| 🤖 **AI-Powered Writing** | Google Gemini writes the entire proposal for you |
-| 🔄 **Multi-Model Fallback** | Auto-discovers and tries multiple AI models — never fails |
-| 📋 **15+ Service Categories** | Web dev, mobile, AI/ML, design, SEO, cloud, and more |
-| 💱 **Multi-Currency** | Supports USD, EUR, GBP, INR, AED |
-| 🎨 **White Clean Theme** | Professional, eye-friendly white UI design |
-| 📥 **PDF Export** | Download a beautifully styled PDF proposal |
-| 📝 **Markdown Export** | Download as Markdown for further editing |
-| 📄 **Text Export** | Download as plain text |
-| ✅ **Readiness Checklist** | Live checklist shows what's missing before generating |
-| 📊 **Live Metrics** | Real-time budget, duration, and daily rate summary |
-| 🔁 **Regenerate** | Generate a fresh version anytime with one click |
+|  **AI-Powered Writing** | Google Gemini writes the entire proposal for you |
+|  **Multi-Model Fallback** | Auto-discovers and tries multiple AI models — never fails |
+|  **15+ Service Categories** | Web dev, mobile, AI/ML, design, SEO, cloud, and more |
+|  **Multi-Currency** | Supports USD, EUR, GBP, INR, AED |
+|  **White Clean Theme** | Professional, eye-friendly white UI design |
+|  **PDF Export** | Download a beautifully styled PDF proposal |
+|  **Markdown Export** | Download as Markdown for further editing |
+|  **Text Export** | Download as plain text |
+|  **Readiness Checklist** | Live checklist shows what's missing before generating |
+|  **Live Metrics** | Real-time budget, duration, and daily rate summary |
+|  **Regenerate** | Generate a fresh version anytime with one click |
 
 ---
 
-## 🔄 How It Works
+##  How It Works
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -88,7 +88,7 @@ It's like having a professional proposal writer available 24/7 — for free.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 proposal_generator/
@@ -101,7 +101,7 @@ proposal_generator/
 
 ---
 
-## 🖥️ Requirements
+##  Requirements
 
 Before running the app, make sure you have the following installed:
 
@@ -114,7 +114,7 @@ Before running the app, make sure you have the following installed:
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Step 1 — Make sure Python is installed
 
@@ -148,7 +148,7 @@ You should see version information for all three packages. If any are missing, r
 
 ---
 
-## 🔑 Getting Your Gemini API Key
+##  Getting Your Gemini API Key
 
 The app needs a **free** Google Gemini API key to work. Here's how to get one:
 
@@ -167,7 +167,7 @@ The app needs a **free** Google Gemini API key to work. Here's how to get one:
 
 ---
 
-## ▶️ Running the App
+##  Running the App
 
 ### Open your terminal and navigate to the project folder:
 
@@ -195,10 +195,10 @@ Press `Ctrl + C` in the terminal.
 
 ---
 
-## 📖 Using the App — Step by Step
+##  Using the App — Step by Step
 
 ### Step 1 — Enter Your API Key
-> Look at the **left sidebar** and paste your Gemini API key in the "🔑 Gemini API Key" field.
+> Look at the **left sidebar** and paste your Gemini API key in the " Gemini API Key" field.
 
 ---
 
@@ -220,21 +220,21 @@ Press `Ctrl + C` in the terminal.
 Click the **"Select all applicable services"** dropdown and choose everything that applies to your project.
 
 **Available services:**
-- 🌐 Web Development
-- 📱 Mobile App Development
-- 🎨 UI/UX Design
-- 🤖 AI / Machine Learning
-- ☁️ Cloud & DevOps
-- 🛡️ Cybersecurity Audit
-- 📊 Data Analytics & BI
-- 🔗 API Integration
-- 🛒 E-Commerce Solutions
-- 📝 Content Management System
-- 📧 Email Marketing Automation
-- 🔍 SEO & Digital Marketing
-- 📡 IoT Solutions
-- 🧪 QA & Testing Services
-- 🎓 Training & Consultation
+-  Web Development
+-  Mobile App Development
+-  UI/UX Design
+-  AI / Machine Learning
+-  Cloud & DevOps
+-  Cybersecurity Audit
+-  Data Analytics & BI
+-  API Integration
+-  E-Commerce Solutions
+-  Content Management System
+-  Email Marketing Automation
+-  SEO & Digital Marketing
+-  IoT Solutions
+-  QA & Testing Services
+-  Training & Consultation
 
 ---
 
@@ -247,9 +247,9 @@ Click the **"Select all applicable services"** dropdown and choose everything th
 | Project Duration | Drag the slider | 7 days to 365 days |
 
 The app instantly shows:
-- 📅 Start and end dates
-- 💰 Daily rate calculation
-- 📊 Project summary cards
+-  Start and end dates
+-  Daily rate calculation
+-  Project summary cards
 
 ---
 
@@ -270,24 +270,24 @@ The app instantly shows:
 
 ### Step 6 — Check the Readiness Checklist
 
-Before generating, verify all items show ✅ in the right panel:
+Before generating, verify all items show in the right panel:
 
 ```
-✅ Client name entered
-✅ Company name entered
-✅ Business described
-✅ Goals defined
-✅ Services selected
-✅ API key provided
+ Client name entered
+ Company name entered
+ Business described
+ Goals defined
+ Services selected
+ API key provided
 ```
 
-If any show ⬜, fill in the missing field.
+If any show , fill in the missing field.
 
 ---
 
 ### Step 7 — Generate!
 
-Click the big **"🚀 Generate AI Proposal"** button in the center.
+Click the big **" Generate AI Proposal"** button in the center.
 
 - Wait 15–30 seconds while the AI writes your proposal
 - A success message shows which AI model was used
@@ -298,20 +298,20 @@ Click the big **"🚀 Generate AI Proposal"** button in the center.
 ### Step 8 — Review & Export
 
 **Two viewing tabs:**
-- **📋 Formatted Preview** — Beautifully rendered with headers, tables, and formatting
-- **📝 Raw Markdown** — The source text if you want to copy or edit it
+- ** Formatted Preview** — Beautifully rendered with headers, tables, and formatting
+- ** Raw Markdown** — The source text if you want to copy or edit it
 
 **Three download options:**
 
 | Button | Format | Best For |
 |--------|--------|---------|
-| 📥 Download PDF | .pdf | Sending to clients |
-| 📝 Download Markdown | .md | Editing in Notion, Obsidian, etc. |
-| 📄 Download Text | .txt | Pasting into Word, email, etc. |
+|  Download PDF | .pdf | Sending to clients |
+|  Download Markdown | .md | Editing in Notion, Obsidian, etc. |
+|  Download Text | .txt | Pasting into Word, email, etc. |
 
 ---
 
-## 🤖 AI Model System
+##  AI Model System
 
 The app uses a **smart, permanent auto-discovery system** that never breaks when Google updates their models.
 
@@ -349,7 +349,7 @@ On every run:
 
 ---
 
-## 📋 Proposal Sections Generated
+##  Proposal Sections Generated
 
 Every generated proposal includes all of these sections:
 
@@ -370,7 +370,7 @@ Every generated proposal includes all of these sections:
 
 ---
 
-## 📥 Export Options
+##  Export Options
 
 ### PDF Export
 The PDF is professionally styled with:
@@ -396,14 +396,14 @@ Perfect for:
 
 ---
 
-## 🛠️ Troubleshooting
+##  Troubleshooting
 
-### ❌ "No API key was provided"
+###  "No API key was provided"
 **Fix:** Enter your Gemini API key in the left sidebar before clicking Generate.
 
 ---
 
-### ❌ "All models failed" or 404 errors
+###  "All models failed" or 404 errors
 **Fix:** The app now auto-discovers models. If this still happens:
 1. Check your internet connection
 2. Verify your API key is correct (starts with `AIzaSy`)
@@ -412,7 +412,7 @@ Perfect for:
 
 ---
 
-### ❌ App doesn't open in browser
+###  App doesn't open in browser
 **Fix:** Manually open your browser and go to:
 ```
 http://localhost:8501
@@ -420,7 +420,7 @@ http://localhost:8501
 
 ---
 
-### ❌ "Module not found" error
+###  "Module not found" error
 **Fix:** Install the missing package:
 ```bash
 pip install streamlit google-genai reportlab
@@ -428,7 +428,7 @@ pip install streamlit google-genai reportlab
 
 ---
 
-### ❌ PDF download not working
+###  PDF download not working
 **Fix:** Try the Markdown or Text download as an alternative. If PDF errors persist, check that `reportlab` is installed:
 ```bash
 pip install reportlab
@@ -436,13 +436,13 @@ pip install reportlab
 
 ---
 
-### ❌ Generation is very slow (> 60 seconds)
+###  Generation is very slow (> 60 seconds)
 This can happen during peak API times. The app will still complete — just wait.
-If it times out, click "🔄 Regenerate Proposal".
+If it times out, click " Regenerate Proposal".
 
 ---
 
-### ❌ Streamlit command not found
+###  Streamlit command not found
 **Fix:**
 ```bash
 python -m streamlit run app.py
@@ -450,7 +450,7 @@ python -m streamlit run app.py
 
 ---
 
-## ❓ FAQ
+##  FAQ
 
 **Q: Is this free to use?**
 A: Yes. The app itself is free and open source. Google Gemini API has a free tier that's more than enough for generating proposals.
@@ -468,7 +468,7 @@ A: Yes. Download the Markdown or Text version and edit it in any text editor, Wo
 ---
 
 **Q: What if I don't like the generated proposal?**
-A: Click "🔄 Regenerate Proposal" to get a completely new version. Each generation is unique.
+A: Click " Regenerate Proposal" to get a completely new version. Each generation is unique.
 
 ---
 
@@ -492,7 +492,7 @@ A: The current version does not support logo uploads. This can be added in a fut
 
 ---
 
-## 👨‍💻 Built With
+##  Built With
 
 | Technology | Role |
 |-----------|------|
@@ -504,17 +504,7 @@ A: The current version does not support logo uploads. This can be added in a fut
 
 ---
 
-## 📃 License
+##  License
 
 This project is open source and available under the [MIT License](https://opensource.org/licenses/MIT).
 You are free to use, modify, and distribute it for personal or commercial purposes.
-
----
-
-<div align="center">
-
-**Made with ❤️ using Google Gemini AI + Streamlit**
-
-*If this tool saves you time, consider starring the project!*
-
-</div>
