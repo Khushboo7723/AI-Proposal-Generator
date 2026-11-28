@@ -497,4 +497,4 @@ A: The current version does not support logo uploads. This can be added in a fut
 ##  License
 
 This project is open source and available under the [MIT License](https://opensource.org/licenses/MIT).
-You are free to use, modify, and distribute it for personal or commercial purposes.
+You are free to use, modify, and distribute it for personal or commercial purposes
